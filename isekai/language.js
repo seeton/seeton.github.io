@@ -4,13 +4,15 @@
   const supported = new Set(articles.map(article => article.lang));
 
   function matchLanguage(tag) {
+    let match;
     if (/^zh(?:-|$)/i.test(tag)) {
-      if (/-hant(?:-|$)/i.test(tag)) return "zh-Hant";
-      if (/-hans(?:-|$)/i.test(tag)) return "zh-Hans";
-      return /-(tw|hk|mo)(?:-|$)/i.test(tag) ? "zh-Hant" : "zh-Hans";
+      if (/-hant(?:-|$)/i.test(tag)) match = "zh-Hant";
+      else if (/-hans(?:-|$)/i.test(tag)) match = "zh-Hans";
+      else match = /-(tw|hk|mo)(?:-|$)/i.test(tag) ? "zh-Hant" : "zh-Hans";
+    } else {
+      match = tag.split("-")[0].toLowerCase();
     }
-    const primary = tag.split("-")[0].toLowerCase();
-    return supported.has(primary) ? primary : undefined;
+    return supported.has(match) ? match : undefined;
   }
 
   function showLanguage() {
