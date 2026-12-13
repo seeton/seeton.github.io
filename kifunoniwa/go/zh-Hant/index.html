@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>使用說明與支援 | 圍棋之庭</title>
+<style>
+:root{color-scheme:light dark;--paper:#f4f5f6;--ink:#202427;--green:#327a33;--muted:#626b73;--brass:#945c0f;--line:#d9dde0;--card:#fff;--mist:#e5f2e3}
+@media(prefers-color-scheme:dark){:root{--paper:#1b1c1f;--ink:#f3f5f6;--green:#93da86;--muted:#aeb6bf;--brass:#ffc56e;--line:#414449;--card:#282a2e;--mist:#293f32}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.9 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;overflow-wrap:anywhere}
+body>header,main,footer{width:min(100% - 2.5rem,45rem);margin:auto}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:.25em}
+a:hover{color:var(--brass)}
+:focus-visible{outline:3px solid #b07928;outline-offset:5px}
+header,footer,.brand{display:flex;align-items:center}
+header,footer{gap:1rem;justify-content:space-between;padding:1.25rem 0;flex-wrap:wrap;font-size:.9rem}
+header{border-bottom:1px solid var(--line)}
+footer{border-top:1px solid var(--line);padding-bottom:2.75rem}
+.brand,h1,h2{font-weight:600;color:var(--green)}
+.brand{font-size:1.38rem;letter-spacing:.08em;gap:.55rem;text-decoration:none}
+main{padding:clamp(2rem,6vw,3.75rem) 0 2rem}
+h1,h2,h3{line-height:1.45;text-wrap:balance}
+h1{font-size:clamp(1.48rem,6.5vw,2.55rem);letter-spacing:.025em;margin:.45rem 0 1rem}
+h2{display:flex;align-items:center;font-size:1.38rem;gap:.6rem;margin:0 0 .85rem}
+h2:before{content:"";display:block;flex:none;width:.65rem;height:.65rem;background:#ae7d3a;border-radius:50%}
+h3{font-size:1.05rem;margin:1.6rem 0 .35rem}
+p{margin:.45rem 0 .95rem}
+.kicker{font-size:.78rem;letter-spacing:.09em;font-weight:700;color:var(--brass);margin:0}
+.intro{font-size:1.05rem;margin:0;max-width:39rem}
+nav{display:flex;flex-wrap:wrap;gap:.4rem 1.3rem;margin:1.5rem 0 0;font-size:.94rem}
+nav a{display:inline-flex;align-items:center;min-height:2.75rem}
+section{margin-top:2.2rem;padding-top:2rem;border-top:1px solid var(--line);scroll-margin:1rem}
+section :last-child{margin-bottom:0}
+ol{padding-left:1.5rem}
+li{padding-left:.2rem;margin:.55rem 0}
+li::marker{font-weight:700;color:var(--brass)}
+details{border-bottom:1px solid var(--line);padding:.4rem 0}
+details:last-child{border-bottom:none}
+summary{padding:.55rem 0;font-weight:600;color:var(--green);cursor:pointer}
+details p{padding:0 0 .75rem}
+pre{background:var(--card);border:1px solid var(--line);border-radius:.6rem;line-height:1.65;padding:1rem 1.2rem;white-space:pre-wrap;user-select:all;font-family:ui-monospace,monospace;font-size:.9rem}
+.note,footer{color:var(--muted);font-size:.9rem}
+.contact{border:0;border-radius:.8rem;background:var(--mist);padding:1.5rem}
+.contact p{margin:.5rem 0}
+@media(max-width:360px){body>header,main,footer{width:calc(100% - 2rem)}.brand{font-size:1.2rem}header{gap:.55rem;font-size:.82rem}.brand svg{width:30px}}
+strong{font-weight:600}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html"><svg width="36" height="36" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><defs><linearGradient id="bg" x2=".48" y2="1"><stop stop-color="#f2c977"/><stop offset="1" stop-color="#ad7130"/></linearGradient></defs><rect width="48" height="48" rx="10" fill="url(#bg)"/><path d="M4 15h40M4 33h40M15 4v40M33 4v40" fill="none" stroke="#804612" stroke-width=".9"/><circle cx="15" cy="15" r="8.35" fill="#192225"/><circle cx="33" cy="33" r="8.35" fill="#192225"/><circle cx="15" cy="33" r="8.35" fill="#fff9ef"/><circle cx="33" cy="15" r="1.5" fill="#52371f"/><path d="M10 12q2-4 7-3M28 30q2-4 7-3" stroke="#607378" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>圍棋之庭</a>
+<a href="privacy.html">隱私權政策</a>
+</header>
+<main>
+<p class="kicker">圍棋之庭 · iPhone 版</p>
+<h1>使用說明與支援</h1>
+<p class="intro">逐手重播 SGF 棋譜，透過勢力圖比較黑白雙方的勢力範圍。棋譜分析與電腦對弈都在你的 iPhone 上進行。</p>
+<p class="note">適用於搭載 iOS 17 或以上版本的 iPhone，無須另行註冊帳號。</p>
+<nav aria-label="本頁目錄"><a href="#start">開啟棋譜</a><a href="#practice">試下與對弈</a><a href="#plan">訂閱方案</a><a href="#faq">常見問題</a><a href="#contact">聯絡我們</a></nav>
+<section id="start">
+<h2>開啟棋譜</h2>
+<ol>
+<li>第一次開啟 App 時，會顯示九路棋譜範例。開啟「勢力圖」後，黑白小方塊會標示雙方勢力較強的區域。</li>
+<li>若要開啟自己的棋譜，請點選「匯入」，再點「選擇檔案」開啟 SGF 檔案，或直接貼上棋譜。</li>
+<li>確認內容後，點選「自動分析」。圖表中線上方代表黑棋佔優勢，下方代表白棋佔優勢。沿著圖表滑動，即可跳到想看的那一手。</li>
+<li>點箭頭可逐手前進或後退，點播放鍵可自動重播。點對局名稱可查看手順列表。</li>
+</ol>
+<details><summary>可複製貼上的 SGF 範例</summary>
+<pre>(;GM[1]FF[4]SZ[9]KM[6.5]PB[黑]PW[白];B[gc];W[cc];B[fg];W[cg];B[dd];W[dc])</pre>
+<p>將這段範例當作新棋譜匯入並分析，會用掉 1 局免費額度。App 內建的範例不扣額度。</p></details>
+</section>
+<section id="practice">
+<h2>試下與對弈</h2>
+<h3>比較不同下法</h3>
+<p>點選空的交叉點即可從該手開始試下。點「回到原譜」會捨棄試下的手順，回到分岔前的局面。</p>
+<h3>與電腦對弈</h3>
+<p>點「電腦對弈」，選擇從目前局面或空棋盤開始，再選擇執黑或執白。電腦是練習對手，會優先考慮提子和打吃。結束對局後仍可回顧手順。</p>
+<h3>保留試下的手順</h3>
+<p>點「另存棋譜」可將起始配置至目前這一手存成新的棋譜。若在儲存前回到原譜或開啟其他棋譜，就會失去試下的手順。</p>
+</section>
+<section id="plan">
+<h2>訂閱方案</h2>
+<h3>每天免費分析 3 局</h3>
+<p>每部裝置每天可免費分析 3 局新棋譜。每日額度依裝置的當地時間，在每天午夜 0 時重設。即使跨日，最近 23 小時內仍以免費分析 6 局為限。若已達上限，App 會顯示下次可免費分析的日期與時間。</p>
+<p>使用內建範例、查看紀錄、在同一天重新分析相同棋譜、試下及與電腦對弈都不會扣除額度。刪除紀錄不會補回已用的額度。</p>
+<h3>無限制月訂閱方案</h3>
+<p>點選畫面上方的剩餘局數或「無限制」即可查看方案。確認購買前，App Store 會顯示你所在地區的每月訂閱價格。訂閱期間可在「圍棋之庭」分析不限局數的新棋譜。其他 App 的訂閱須另行購買。</p>
+<p>確認購買後，Apple 會向你的 Apple 帳號收費。訂閱每月自動續訂，直到你取消為止。若不想續訂，請至少在下次續訂前 24 小時到訂閱管理頁面取消。刪除 App 不會取消訂閱。</p>
+<p>更換裝置後，請使用購買時的 Apple 帳號登入，再回復購買項目。回復購買項目不會復原已刪除的棋譜或紀錄。購買、回復與管理訂閱都需要連線至 App Store。</p>
+<p><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">使用條款（Apple 標準使用者授權合約）</a> &nbsp; <a href="privacy.html">隱私權政策</a></p>
+</section>
+<section id="faq">
+<h2>常見問題</h2>
+<details><summary>無法開啟 SGF 檔案，該怎麼辦？</summary>
+<p>支援 9 路、13 路及 19 路棋盤。上限為 1.2 MB、40 萬個字元、700 手。請使用 UTF-8 或 Shift_JIS 編碼儲存檔案。若檔案包含多局或變化圖，App 會開啟第一局，在每個分岔處沿著第一條手順重播。支援起始配置、讓子、指定先下的一方與停一手。若在對局中途編輯棋子位置或更改輪到哪一方下，則無法讀取。</p></details>
+<details><summary>如何解讀目差和勢力圖？</summary>
+<p>目差是將全盤雙方的勢力差扣除貼目後得到的估計值。若 SGF 未指定貼目，則以 0 目計算。從空棋盤開始的對局則採用 6.5 目。棋盤上必須同時有黑子和白子才會顯示目差。App 不判定棋子的死活或正式勝負。</p></details>
+<details><summary>試下時採用哪些規則？</summary>
+<p>禁止立即回提劫子，也不能下自殺手。雙方連續停一手後即終局。未採用超級劫規則。試下前的原譜手數也算在內，總計最多 700 手。</p></details>
+<details><summary>如何查看已儲存的棋譜？</summary>
+<p>點選畫面上方的「紀錄」，即可查看匯入的 SGF 和手動儲存的棋譜。若要移除一份棋譜，請在該項目上向左滑動，再點「刪除」。原始檔案仍保留在原來的位置。</p></details>
+</section>
+<section class="contact" id="contact">
+<h2>聯絡我們</h2>
+<p>圍棋之庭支援服務 · seeton</p>
+<p><a href="mailto:yoseeton@icloud.com">yoseeton@icloud.com</a></p>
+<p>回報問題時，請提供 iPhone 機型、iOS 版本、問題發生前的操作及畫面顯示的內容。請勿提供密碼、付款資料或棋手的個人資料。</p>
+</section>
+</main>
+<footer><span>© seeton</span><a href="privacy.html">隱私權政策</a></footer>
+</body>
+</html>

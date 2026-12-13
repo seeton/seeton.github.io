@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Help and support | Chess Garden</title>
+<style>
+:root{color-scheme:light dark;--paper:#f4f5f6;--ink:#202427;--green:#327a33;--muted:#626b73;--brass:#945c0f;--line:#d9dde0;--card:#fff;--mist:#e5f2e3}
+@media(prefers-color-scheme:dark){:root{--paper:#1b1c1f;--ink:#f3f5f6;--green:#93da86;--muted:#aeb6bf;--brass:#ffc56e;--line:#414449;--card:#282a2e;--mist:#293f32}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.9 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;overflow-wrap:anywhere}
+body>header,main,footer{width:min(100% - 2.5rem,45rem);margin:auto}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:.25em}
+a:hover{color:var(--brass)}
+:focus-visible{outline:3px solid #b07928;outline-offset:5px}
+header,footer,.brand{display:flex;align-items:center}
+header,footer{gap:1rem;justify-content:space-between;padding:1.25rem 0;flex-wrap:wrap;font-size:.9rem}
+header{border-bottom:1px solid var(--line)}
+footer{border-top:1px solid var(--line);padding-bottom:2.75rem}
+.brand,h1,h2{font-weight:600;color:var(--green)}
+.brand{font-size:1.38rem;letter-spacing:.08em;gap:.55rem;text-decoration:none}
+main{padding:clamp(2rem,6vw,3.75rem) 0 2rem}
+h1,h2,h3{line-height:1.45;text-wrap:balance}
+h1{font-size:clamp(1.48rem,6.5vw,2.55rem);letter-spacing:.025em;margin:.45rem 0 1rem}
+h2{display:flex;align-items:center;font-size:1.38rem;gap:.6rem;margin:0 0 .85rem}
+h2:before{content:"";display:block;flex:none;width:.65rem;height:.65rem;background:#ae7d3a;border-radius:50%}
+h3{font-size:1.05rem;margin:1.6rem 0 .35rem}
+p{margin:.45rem 0 .95rem}
+.kicker{font-size:.78rem;letter-spacing:.09em;font-weight:700;color:var(--brass);margin:0}
+.intro{font-size:1.05rem;margin:0;max-width:39rem}
+nav{display:flex;flex-wrap:wrap;gap:.4rem 1.3rem;margin:1.5rem 0 0;font-size:.94rem}
+nav a{display:inline-flex;align-items:center;min-height:2.75rem}
+section{margin-top:2.2rem;padding-top:2rem;border-top:1px solid var(--line);scroll-margin:1rem}
+section :last-child{margin-bottom:0}
+ol{padding-left:1.5rem}
+li{padding-left:.2rem;margin:.55rem 0}
+li::marker{font-weight:700;color:var(--brass)}
+details{border-bottom:1px solid var(--line);padding:.4rem 0}
+details:last-child{border-bottom:none}
+summary{padding:.55rem 0;font-weight:600;color:var(--green);cursor:pointer}
+details p{padding:0 0 .75rem}
+pre{background:var(--card);border:1px solid var(--line);border-radius:.6rem;line-height:1.65;padding:1rem 1.2rem;white-space:pre-wrap;user-select:all;font-family:ui-monospace,monospace;font-size:.9rem}
+.note,footer{color:var(--muted);font-size:.9rem}
+.contact{border:0;border-radius:.8rem;background:var(--mist);padding:1.5rem}
+.contact p{margin:.5rem 0}
+@media(max-width:360px){body>header,main,footer{width:calc(100% - 2rem)}.brand{font-size:1.2rem}header{gap:.55rem;font-size:.82rem}.brand svg{width:30px}}
+strong{font-weight:600}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html"><svg width="36" height="36" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><defs><linearGradient id="bg" x2=".48" y2="1"><stop stop-color="#489494"/><stop offset="1" stop-color="#11424e"/></linearGradient></defs><rect width="48" height="48" rx="10" fill="url(#bg)"/><path fill="#fff7df" d="M29 5c-4 2-6 4-8 8l-6 2-8 11 5 5 11-6c1 4-7 5-8 11h23C44 20 37 11 29 9z"/><path d="M28 12c7 4 9 11 8 20" fill="none" stroke="#a7d7c9" stroke-width="2.5" stroke-linecap="round"/><circle cx="19.5" cy="19" r="1.7" fill="#1b5556"/><rect x="11" y="38" width="30" height="4.7" rx="2.35" fill="#fff7df"/></svg>Chess Garden</a>
+<a href="privacy.html">Privacy policy</a>
+</header>
+<main>
+<p class="kicker">Chess Garden for iPhone</p>
+<h1>Help and support</h1>
+<p class="intro">Follow the main line of a PGN game, find the moves that changed the evaluation, and explore the engine’s best line. Analysis and games against the AI run on your iPhone.</p>
+<p class="note">Requires an iPhone with iOS 17 or later. No app account is needed.</p>
+<nav aria-label="On this page"><a href="#start">Open a game</a><a href="#practice">Try a variation</a><a href="#plan">Plans and pricing</a><a href="#faq">Common questions</a><a href="#contact">Contact</a></nav>
+<section id="start">
+<h2>Open a game</h2>
+<ol>
+<li>The first time you open Chess Garden, you’ll see the Evans Gambit sample. On the evaluation graph, values above the center line favor White and values below it favor Black. Drag along the graph to jump to a move.</li>
+<li>To open your own game, tap <strong>Import PGN</strong>. Tapping <strong>Paste</strong> imports one game and starts analysis immediately.</li>
+<li>If you use <strong>Choose file</strong> or enter the PGN by hand, check the text and tap <strong>Analyze game</strong>.</li>
+<li>Open <strong>Move list</strong> to follow the moves played. Tap <strong>Best move</strong> to see the engine’s line from the current position.</li>
+</ol>
+<details><summary>Try this PGN</summary>
+<pre>1. f3 e5 2. g4 Qh4# 0-1</pre>
+<p>Importing this example as a new game uses one free analysis. The sample built into the app is always free.</p></details>
+</section>
+<section id="practice">
+<h2>Try a variation</h2>
+<h3>Explore a different move</h3>
+<p>Tap a piece, then its destination. You can also open <strong>Best move</strong> and tap <strong>Try best move</strong> to play the suggested move on the board.</p>
+<h3>Play from the current position</h3>
+<p>While the game is still in progress, tap <strong>Play AI</strong> and choose White or Black. Tap <strong>End and review</strong> to examine the moves you played.</p>
+<p>Variations and games against the AI aren’t saved to history. <strong>Back to game</strong> discards your variation and returns you to the position where you branched off.</p>
+</section>
+<section id="plan">
+<h2>Plans and pricing</h2>
+<h3>Three free games a day</h3>
+<p>On each device, you can analyze up to three new games for free per day. The daily allowance resets at midnight in the device’s local time zone. A separate limit of six free analyses in any 23-hour period applies even across midnight. If you reach either limit, the app shows when you can next analyze a new game for free.</p>
+<p>Using the built-in sample, opening history, analyzing the same game again on the same local day, trying variations, and playing the AI don’t use your allowance. Deleting a game doesn’t restore an analysis.</p>
+<h3>Unlimited monthly plan</h3>
+<p>Tap the remaining game count or the unlimited badge at the top. The App Store shows the monthly price for your region before you confirm. An active subscription lets you analyze unlimited new games in Chess Garden. Subscriptions to other apps are separate. Game history still holds the 12 most recent games.</p>
+<p>Apple charges your Apple Account when you confirm the purchase. The subscription renews automatically every month. To stop the next renewal, open subscription management and cancel at least 24 hours before renewal. Deleting the app does not cancel your subscription.</p>
+<p>On a new device, sign in with the Apple Account you used to subscribe and restore your purchases. Restoring a purchase won’t recover deleted games or history. Purchasing, restoring, and managing a subscription require an App Store connection.</p>
+<p><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use (Apple’s standard EULA)</a> &nbsp; <a href="privacy.html">Privacy policy</a></p>
+</section>
+<section id="faq">
+<h2>Common questions</h2>
+<details><summary>Why won’t my PGN open?</summary>
+<p>Import one standard chess game at a time. The main line can contain up to 600 half-moves. Each move by White or Black counts as one half-move. Save the file in UTF-8 or Shift_JIS and keep it within both 1 MB and 100,000 characters. A FEN tag can specify the starting position.</p></details>
+<details><summary>Why is a move marked “Review”?</summary>
+<p>The move differs from the engine’s best move, and the evaluation dropped by about 1.5 pawns or more for the side that played it. Go back one move and tap <strong>Best move</strong> to try another line.</p></details>
+<details><summary>How reliable are best moves and mate scores?</summary>
+<p>The engine has limited search time and may miss a stronger move or a checkmate. The number in a mate score counts how many more moves the winning side needs to deliver checkmate.</p></details>
+<details><summary>Where are my saved games?</summary>
+<p>Tap the clock at the top to open <strong>Game history</strong>. Search by player name or select a game. The app keeps the 12 most recent games and removes the oldest when it reaches the limit. Swipe left on a game and tap <strong>Delete</strong> to remove it. The original file stays where you saved it.</p></details>
+</section>
+<section class="contact" id="contact">
+<h2>Contact</h2>
+<p>Chess Garden support · seeton</p>
+<p><a href="mailto:yoseeton@icloud.com">yoseeton@icloud.com</a></p>
+<p>When reporting a problem, include your iPhone model, iOS version, what you did just before the issue, and what appeared on the screen. Please leave out passwords, payment details, and players’ personal information.</p>
+</section>
+</main>
+<footer><span>© seeton</span><a href="privacy.html">Privacy policy</a></footer>
+</body>
+</html>
