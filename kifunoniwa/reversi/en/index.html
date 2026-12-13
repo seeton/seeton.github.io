@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Help and support | Reversi Garden</title>
+<style>
+:root{color-scheme:light dark;--paper:#f4f5f6;--ink:#202427;--green:#086049;--muted:#626b73;--brass:#945c0f;--line:#d9dde0;--card:#fff;--mist:#e3f2e9}
+@media(prefers-color-scheme:dark){:root{--paper:#1b1c1f;--ink:#f3f5f6;--green:#81dbb8;--muted:#aeb6bf;--brass:#ffc56e;--line:#414449;--card:#282a2e;--mist:#1c4037}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.9 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;overflow-wrap:anywhere}
+body>header,main,footer{width:min(100% - 2.5rem,45rem);margin:auto}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:.25em}
+a:hover{color:var(--brass)}
+:focus-visible{outline:3px solid #b07928;outline-offset:5px}
+header,footer,.brand{display:flex;align-items:center}
+header,footer{gap:1rem;justify-content:space-between;padding:1.25rem 0;flex-wrap:wrap;font-size:.9rem}
+header{border-bottom:1px solid var(--line)}
+footer{border-top:1px solid var(--line);padding-bottom:2.75rem}
+.brand,h1,h2{font-weight:600;color:var(--green)}
+.brand{font-size:1.38rem;letter-spacing:.08em;gap:.55rem;text-decoration:none}
+main{padding:clamp(2rem,6vw,3.75rem) 0 2rem}
+h1,h2,h3{line-height:1.45;text-wrap:balance}
+h1{font-size:clamp(1.48rem,6.5vw,2.55rem);letter-spacing:.025em;margin:.45rem 0 1rem}
+h2{display:flex;align-items:center;font-size:1.38rem;gap:.6rem;margin:0 0 .85rem}
+h2:before{content:"";display:block;flex:none;width:.65rem;height:.65rem;background:#ae7d3a;border-radius:50%}
+h3{font-size:1.05rem;margin:1.6rem 0 .35rem}
+p{margin:.45rem 0 .95rem}
+.kicker{font-size:.78rem;letter-spacing:.09em;font-weight:700;color:var(--brass);margin:0}
+.intro{font-size:1.05rem;margin:0;max-width:39rem}
+nav{display:flex;flex-wrap:wrap;gap:.4rem 1.3rem;margin:1.5rem 0 0;font-size:.94rem}
+nav a{display:inline-flex;align-items:center;min-height:2.75rem}
+section{margin-top:2.2rem;padding-top:2rem;border-top:1px solid var(--line);scroll-margin:1rem}
+section :last-child{margin-bottom:0}
+ol{padding-left:1.5rem}
+li{padding-left:.2rem;margin:.55rem 0}
+li::marker{font-weight:700;color:var(--brass)}
+details{border-bottom:1px solid var(--line);padding:.4rem 0}
+details:last-child{border-bottom:none}
+summary{padding:.55rem 0;font-weight:600;color:var(--green);cursor:pointer}
+details p{padding:0 0 .75rem}
+pre{background:var(--card);border:1px solid var(--line);border-radius:.6rem;line-height:1.65;padding:1rem 1.2rem;white-space:pre-wrap;user-select:all;font-family:ui-monospace,monospace;font-size:.9rem}
+.note,footer{color:var(--muted);font-size:.9rem}
+.contact{border:0;border-radius:.8rem;background:var(--mist);padding:1.5rem}
+.contact p{margin:.5rem 0}
+@media(max-width:360px){body>header,main,footer{width:calc(100% - 2rem)}.brand{font-size:1.2rem}header{gap:.55rem;font-size:.82rem}.brand svg{width:30px}}
+strong{font-weight:600}
+.brand{letter-spacing:.025em}.brand svg{border-radius:22%;flex:none}.links{display:flex;flex-wrap:wrap;gap:1rem}.links a{display:inline-block;padding:.35rem 0}code{font-size:.94em;font-family:ui-monospace,monospace}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html"><svg width="36" height="36" aria-hidden="true" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" style="--ink:#062c2e">
+    <defs><linearGradient id="garden" x1=".2" y1="0" x2=".7" y2="1">
+      <stop stop-color="#56c887"/><stop offset="1" stop-color="#086049"/>
+    </linearGradient></defs>
+    <rect width="1024" height="1024" fill="url(#garden)"/><circle cx="333" cy="333" r="164" fill="var(--ink)"/>
+      <circle cx="691" cy="691" r="164" fill="var(--ink)"/>
+      <defs>
+      <mask id="engraving" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+        <rect width="1024" height="1024" fill="white"/>
+        <g fill="black"><path d="M496 693Q320 660 314 460Q474 480 496 693Z
+  M520 612Q489 384 689 342Q704 530 520 612Z
+  M523 722Q587 571 718 560Q699 695 523 722Z" transform="translate(691 326) scale(0.52) translate(-512 -532)"/></g>
+      </mask>
+    </defs>
+    <g fill="var(--ink)" opacity=".22" transform="translate(0 21)"><circle cx="691" cy="333" r="164"/><circle cx="333" cy="691" r="164"/></g>
+    <g fill="#fcfff7" mask="url(#engraving)"><circle cx="691" cy="333" r="164"/><circle cx="333" cy="691" r="164"/></g></svg>Reversi Garden</a>
+<div class="links"><a href="privacy.html">Privacy policy</a><a href="../index.html" hreflang="ja" lang="ja">日本語</a></div>
+</header>
+<main>
+<p class="kicker">Reversi Garden for iPhone</p>
+<h1>Help and support</h1>
+<p class="intro">Try taking the top-right corner as Black after move 32 in the sample. Compare your choice with the move played and see the final disc margin in the endgame.</p>
+<p class="note">For iPhone with iOS 17 or later. Analysis and play work offline without an app account.</p>
+<nav aria-label="On this page"><a href="#start">Try the sample</a><a href="#import">Import a game</a><a href="#practice">Play and practice</a><a href="#plan">Pricing</a><a href="#contact">Contact</a></nav>
+<section id="start">
+<h2>Try the sample</h2>
+<p>The sample opens after White plays C5. The small dots show legal moves for Black. Tap H1 in the top-right corner, then tap <strong>Back to original</strong> to compare with D7 in the game. A player with no legal move passes automatically.</p>
+<p>Tap <strong>Show hint</strong> to mark the suggested square with a star. Drag along the evaluation graph to revisit a position. Tap the move count to see the whole game. You can reopen the sample from the clock icon.</p>
+<details><summary>How do I read the disc margin?</summary><p>Positive values favor Black and negative values favor White. With ten or fewer empty squares, the engine searches to the end with best play and shows Black’s disc count minus White’s. Earlier scores estimate the advantage using factors such as corners and mobility. The scores are not win probabilities.</p></details>
+</section>
+<section id="import">
+<h2>Import a game</h2>
+<ol>
+<li>Tap <strong>Import</strong>. Paste a game, enter moves by hand or tap <strong>Choose file</strong>. Use one game per file, up to 128 KiB, encoded as UTF-8 or Shift_JIS.</li>
+<li>Use a list of moves or a GGF game from the standard 8×8 opening with Black to move. A1 is at the top left. Spaces between moves and explicit passes are optional.</li>
+<li>Choose the side to practice or select <strong>Both</strong>. Tap <strong>Analyze game</strong>. The app saves the game and the analysis on your iPhone.</li>
+</ol>
+<details><summary>Text to try</summary><pre>d3e3f3e2f6g3g2c4f2h2f1c6d2c2b4f5g1e1d1f7h4a4g4h3f4h5b1b2d6c7c1c5</pre><p>Importing this text as a new game uses one free analysis. The built-in sample is always free.</p></details>
+</section>
+<section id="practice">
+<h2>Play and practice</h2>
+<h3>Try a different move</h3>
+<p>Play a move from the sample or an earlier position to save a separate variation. Tap <strong>Back to original</strong> to return to the position where you branched off. The variation stays in your library.</p>
+<h3>Play against the computer or a friend</h3>
+<p>Tap <strong>Play</strong>. Choose a side to face the computer, or select <strong>Two players</strong> to take turns on this iPhone. Start a new game or continue from the current position.</p>
+<h3>Practice missed moves</h3>
+<p><strong>Practice</strong> offers up to five positions from the latest 30 games, prioritizing unseen positions where the engine found a stronger move. Play your answer and compare it with the original and suggested moves. When there are no suitable positions, the app uses the sample.</p>
+<details><summary>How do I share or delete a game?</summary><p>Tap the clock icon to open <strong>Library</strong>. Search by title or select <strong>Share current game</strong> for a text copy. To delete a record, open a different game or the sample first. Swipe left on the record and choose <strong>Delete</strong>. The original file stays in place.</p></details>
+</section>
+<section id="plan">
+<h2>Plans and pricing</h2>
+<h3>Three free games a day</h3>
+<p>On each device, you can analyze up to three new games for free per day. The daily allowance resets at midnight in the device’s local time zone. A separate limit of six free analyses in any 23-hour period applies even across midnight. If you reach either limit, the app shows when you can next analyze a new game for free.</p>
+<p>Using the built-in sample, opening history, analyzing the same game again on the same local day, trying variations, playing games, and practicing don’t use your allowance. Deleting a game doesn’t restore an analysis.</p>
+<h3>Unlimited monthly plan</h3>
+<p>Tap the remaining game count or the unlimited badge at the top. The monthly price in Japan is ¥500. The App Store shows the price for your region before you confirm. An active subscription lets you analyze unlimited new games in Reversi Garden. Subscriptions to other apps are separate.</p>
+<p>Apple charges your Apple Account when you confirm the purchase. The subscription renews automatically every month. To stop the next renewal, open subscription management and cancel at least 24 hours before renewal. Deleting the app does not cancel your subscription.</p>
+<p>On a new device, sign in with the Apple Account you used to subscribe and tap <strong>Restore Purchases</strong>. Restoring a purchase won’t recover deleted games or history. Purchasing, restoring, and managing a subscription require an App Store connection.</p>
+<p><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use (Apple’s standard EULA)</a> &nbsp; <a href="privacy.html">Privacy policy</a></p>
+</section>
+<section class="contact" id="contact">
+<h2>Contact</h2>
+<p>Reversi Garden support · seeton</p>
+<p><a href="mailto:yoseeton@icloud.com">yoseeton@icloud.com</a></p>
+<p>When reporting a problem, include your iPhone model, iOS version, what you did just before the issue, and what appeared on the screen. Please leave out passwords, payment details, and players’ personal information.</p>
+</section>
+</main>
+<footer><span>© seeton</span><a href="privacy.html">Privacy policy</a></footer>
+</body>
+</html>

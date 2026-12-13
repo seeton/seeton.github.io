@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>使い方とサポート｜五目の庭</title>
+<style>
+:root{color-scheme:light dark;--paper:#f4f5f6;--ink:#202427;--green:#874417;--muted:#626b73;--brass:#945c0f;--line:#d9dde0;--card:#fff;--mist:#f9ebdd}
+@media(prefers-color-scheme:dark){:root{--paper:#1b1c1f;--ink:#f3f5f6;--green:#ffc288;--muted:#aeb6bf;--brass:#ffc56e;--line:#414449;--card:#282a2e;--mist:#452e21}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.9 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;overflow-wrap:anywhere}
+body>header,main,footer{width:min(100% - 2.5rem,45rem);margin:auto}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:.25em}
+a:hover{color:var(--brass)}
+:focus-visible{outline:3px solid #b07928;outline-offset:5px}
+header,footer,.brand{display:flex;align-items:center}
+header,footer{gap:1rem;justify-content:space-between;padding:1.25rem 0;flex-wrap:wrap;font-size:.9rem}
+header{border-bottom:1px solid var(--line)}
+footer{border-top:1px solid var(--line);padding-bottom:2.75rem}
+.brand,h1,h2{font-weight:600;color:var(--green)}
+.brand{font-size:1.38rem;letter-spacing:.08em;gap:.55rem;text-decoration:none}
+main{padding:clamp(2rem,6vw,3.75rem) 0 2rem}
+h1,h2,h3{line-height:1.45;text-wrap:balance}
+h1{font-size:clamp(1.48rem,6.5vw,2.55rem);letter-spacing:.025em;margin:.45rem 0 1rem}
+h2{display:flex;align-items:center;font-size:1.38rem;gap:.6rem;margin:0 0 .85rem}
+h2:before{content:"";display:block;flex:none;width:.65rem;height:.65rem;background:#ae7d3a;border-radius:50%}
+h3{font-size:1.05rem;margin:1.6rem 0 .35rem}
+p{margin:.45rem 0 .95rem}
+.kicker{font-size:.78rem;letter-spacing:.09em;font-weight:700;color:var(--brass);margin:0}
+.intro{font-size:1.05rem;margin:0;max-width:39rem}
+nav{display:flex;flex-wrap:wrap;gap:.4rem 1.3rem;margin:1.5rem 0 0;font-size:.94rem}
+nav a{display:inline-flex;align-items:center;min-height:2.75rem}
+section{margin-top:2.2rem;padding-top:2rem;border-top:1px solid var(--line);scroll-margin:1rem}
+section :last-child{margin-bottom:0}
+ol{padding-left:1.5rem}
+li{padding-left:.2rem;margin:.55rem 0}
+li::marker{font-weight:700;color:var(--brass)}
+details{border-bottom:1px solid var(--line);padding:.4rem 0}
+details:last-child{border-bottom:none}
+summary{padding:.55rem 0;font-weight:600;color:var(--green);cursor:pointer}
+details p{padding:0 0 .75rem}
+pre{background:var(--card);border:1px solid var(--line);border-radius:.6rem;line-height:1.65;padding:1rem 1.2rem;white-space:pre-wrap;user-select:all;font-family:ui-monospace,monospace;font-size:.9rem}
+.note,footer{color:var(--muted);font-size:.9rem}
+.contact{border:0;border-radius:.8rem;background:var(--mist);padding:1.5rem}
+.contact p{margin:.5rem 0}
+@media(max-width:360px){body>header,main,footer{width:calc(100% - 2rem)}.brand{font-size:1.2rem}header{gap:.55rem;font-size:.82rem}.brand svg{width:30px}}
+.brand{letter-spacing:.025em}.brand svg{border-radius:22%;flex:none}.links{display:flex;flex-wrap:wrap;gap:1rem}.links a{display:inline-block;padding:.35rem 0}code{font-size:.94em;font-family:ui-monospace,monospace}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html"><svg width="36" height="36" aria-hidden="true" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" style="--ink:#47241b">
+    <defs><linearGradient id="garden" x1=".2" y1="0" x2=".7" y2="1">
+      <stop stop-color="#ffc362"/><stop offset="1" stop-color="#b6591e"/>
+    </linearGradient></defs>
+    <rect width="1024" height="1024" fill="url(#garden)"/><path d="M210 132V892M512 132V892M814 132V892M132 210H892M132 512H892M132 814H892"
+        stroke="#fcfff7" opacity=".48" stroke-width="21" stroke-linecap="round"/>
+       <g fill="var(--ink)"><circle cx="210" cy="814" r="108"/><circle cx="512" cy="512" r="145"/><circle cx="814" cy="210" r="108"/></g>
+       <defs>
+      <mask id="engraving" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+        <rect width="1024" height="1024" fill="white"/>
+        <g fill="black"><path d="M496 693Q320 660 314 460Q474 480 496 693Z
+  M520 612Q489 384 689 342Q704 530 520 612Z
+  M523 722Q587 571 718 560Q699 695 523 722Z" transform="translate(814 810) scale(0.42) translate(-512 -532)"/></g>
+      </mask>
+    </defs>
+    <g fill="var(--ink)" opacity=".22" transform="translate(0 21)"><circle cx="210" cy="512" r="106"/><circle cx="814" cy="814" r="128"/></g>
+    <g fill="#fcfff7" mask="url(#engraving)"><circle cx="210" cy="512" r="106"/><circle cx="814" cy="814" r="128"/></g></svg>五目の庭</a>
+<div class="links"><a href="privacy.html">プライバシーポリシー</a><a href="en/index.html" hreflang="en" lang="en">English</a></div>
+</header>
+<main>
+<p class="kicker">五目の庭　／　iPhone版</p>
+<h1>使い方とサポート</h1>
+<p class="intro">黒の次の一手で、白がどちらを止めても勝てる形を作ってみましょう。自由五目と、黒に禁手がある連珠の練習ができます。</p>
+<p class="note">iOS 17以降のiPhoneに対応しています。解析や対局は通信なしで使えます。アプリ専用のアカウントは不要です。</p>
+<nav aria-label="このページの目次"><a href="#start">見本を試す</a><a href="#import">棋譜を開く</a><a href="#practice">対局と復習</a><a href="#plan">料金プラン</a><a href="#contact">お問い合わせ</a></nav>
+<section id="start">
+<h2>見本を試す</h2>
+<p>見本は白がK8に打った直後です。黒でE8に打つと、白がD8とI8の片方を止めても、もう片方で五連を作れます。交点をタップするか、指を滑らせて位置を確かめてから離してください。</p>
+<p>「候補を盤に表示」で推奨する交点がわかります。終局すると勝った側の連に線が引かれます。形勢グラフをなぞると局面を移動できます。盤の下の手数を押すと手順一覧が開きます。見本は時計アイコンからいつでも開き直せます。</p>
+<details><summary>自由五目と連珠の違いは？</summary><p>自由五目は縦・横・斜めのいずれかに5個以上並べると勝ちです。連珠では黒が中央のH8から始め、三々・四々・長連の禁手があります。大会の指定打ち出しや色の交換、パスは扱いません。評価値は有利な側とその度合いを示します。表示される数値は勝率ではありません。</p></details>
+</section>
+<section id="import">
+<h2>棋譜を開く</h2>
+<ol>
+<li>「読込」をタップし、テキストを貼り付けるか入力します。「ファイルを選択」から開く場合は1局分、128 KiB以内のUTF-8かShift_JISのファイルを用意してください。</li>
+<li>15路盤の座標列か、分岐のないSGF（GM[4]、SZ[15]）を読み込めます。座標列は左下がA1で、I列を含みます。連珠の禁手を適用するには先頭に <code>RENJU</code> を付けます。置き石やパスには対応していません。</li>
+<li>復習する側を選びます。どちらも練習するなら「両方」を選んでください。「全手を解析」を押すと、棋譜と解析結果が端末に保存されます。</li>
+</ol>
+<details><summary>貼り付けて試せる棋譜</summary><pre>H8 H9 G9 F10 I9 J10 G8 J8 F8 K8</pre><p>この例を新しく読み込むと無料枠を1局使います。アプリに入っている見本は無料枠を使いません。</p></details>
+</section>
+<section id="practice">
+<h2>対局と復習</h2>
+<h3>手順を変えて試す</h3>
+<p>見本や棋譜の途中から別の手を試すと、続きが別の棋譜に保存されます。「本譜に戻る」で分岐前の局面に戻っても、検討した手順は履歴に残ります。</p>
+<h3>CPUや友だちと対局する</h3>
+<p>「対局する」をタップし、自分の側を選ぶとCPUと対局できます。「ふたり」を選ぶと、同じiPhoneで交代しながら遊べます。初期局面か、表示中の局面から始められます。</p>
+<h3>見逃した手を復習する</h3>
+<p>「復習問題」では、直近30局から実戦の手より高く評価された候補手がある局面を選び、未出題のものを優先して最大5問出します。盤で答えると、実戦の手や推奨手と比べられます。該当する局面がないときは見本を使います。</p>
+<details><summary>棋譜を共有・削除するには？</summary><p>時計アイコンから「対局履歴」を開きます。対局名で検索でき、「現在の棋譜を共有」で手順をテキストで送れます。削除するときは、別の棋譜か見本を開いてから、一覧で対象の棋譜を左にスワイプして「削除」を選びます。読み込み元のファイルは残ります。</p></details>
+</section>
+<section id="plan">
+<h2>料金プラン</h2>
+<h3>1日3局まで無料</h3>
+<p>新しい棋譜の無料解析は1端末につき1日3局までです。1日の枠は端末の現地時間で毎日午前0時に更新します。日付が変わっても直近23時間で最大6局です。上限に達したときは、次に無料で解析できる日時を確認できます。</p>
+<p>アプリ内のサンプル、履歴の閲覧、同じ日の同一棋譜の再解析、手順の検討、対局、復習問題は無料枠を使いません。履歴を削除しても使用済みの枠は戻りません。</p>
+<h3>無制限プラン　月額500円（日本）</h3>
+<p>購入前に、App Storeに表示されるお住まいの地域の価格をご確認ください。</p>
+<p>画面上部の残り局数または「無制限」をタップすると、「料金プラン」が開きます。購読中は「五目の庭」で新しい棋譜を何局でも解析できます。他のアプリの購読とは別です。</p>
+<p>購入を確定するとApple Accountに請求される自動更新サブスクリプションです。解約するまで1か月ごとに更新されます。次の更新を止めるには、更新日の24時間前までに「購読を管理」から解約してください。アプリを削除しても解約されません。</p>
+<p>機種変更後などは、購入時と同じApple Accountで「購入を復元」を選びます。購入の復元で削除済みの棋譜や履歴は戻りません。購入、復元、購読の管理にはApp Storeへの接続が必要です。</p>
+<p><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">利用規約（Apple標準EULA）</a>　<a href="privacy.html">プライバシーポリシー</a></p>
+</section>
+<section class="contact" id="contact">
+<h2>お問い合わせ</h2>
+<p>「五目の庭」のサポート窓口　seeton</p>
+<p><a href="mailto:yoseeton@icloud.com">yoseeton@icloud.com</a></p>
+<p>不具合のご相談には、iPhoneの機種、iOSのバージョン、直前の操作と表示された内容をお知らせください。パスワードや決済情報、対局者の個人情報は送らないでください。</p>
+</section>
+</main>
+<footer><span>© seeton</span><a href="privacy.html">プライバシーポリシー</a></footer>
+</body>
+</html>
