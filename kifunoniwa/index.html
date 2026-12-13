@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>使い方とサポート｜棋譜の庭</title>
+<style>
+:root{color-scheme:light dark;--paper:#f4f5f6;--ink:#202427;--green:#327a33;--muted:#626b73;--brass:#945c0f;--line:#d9dde0;--card:#fff;--mist:#e5f2e3}
+@media(prefers-color-scheme:dark){:root{--paper:#1b1c1f;--ink:#f3f5f6;--green:#93da86;--muted:#aeb6bf;--brass:#ffc56e;--line:#414449;--card:#282a2e;--mist:#293f32}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.9 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;overflow-wrap:anywhere}
+body>header,main,footer{width:min(100% - 2.5rem,45rem);margin:auto}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:.25em}
+a:hover{color:var(--brass)}
+:focus-visible{outline:3px solid #b07928;outline-offset:5px}
+header,footer,.brand{display:flex;align-items:center}
+header,footer{gap:1rem;justify-content:space-between;padding:1.25rem 0;flex-wrap:wrap;font-size:.9rem}
+header{border-bottom:1px solid var(--line)}
+footer{border-top:1px solid var(--line);padding-bottom:2.75rem}
+.brand,h1,h2{font-weight:600;color:var(--green)}
+.brand{font-size:1.38rem;letter-spacing:.08em;gap:.55rem;text-decoration:none}
+main{padding:clamp(2rem,6vw,3.75rem) 0 2rem}
+h1,h2,h3{line-height:1.45;text-wrap:balance}
+h1{font-size:clamp(1.48rem,6.5vw,2.55rem);letter-spacing:.025em;margin:.45rem 0 1rem}
+h2{display:flex;align-items:center;font-size:1.38rem;gap:.6rem;margin:0 0 .85rem}
+h2:before{content:"";display:block;flex:none;width:.66rem;height:.72rem;background:#ae7d3a;clip-path:polygon(50% 0,90% 20%,100% 100%,0 100%,10% 20%)}
+h3{font-size:1.05rem;margin:1.6rem 0 .35rem}
+p{margin:.45rem 0 .95rem}
+.kicker{font-size:.78rem;letter-spacing:.09em;font-weight:700;color:var(--brass);margin:0}
+.intro{font-size:1.05rem;margin:0;max-width:39rem}
+nav{display:flex;flex-wrap:wrap;gap:.4rem 1.3rem;margin:1.5rem 0 0;font-size:.94rem}
+nav a{display:inline-flex;align-items:center;min-height:2.75rem}
+section{margin-top:2.2rem;padding-top:2rem;border-top:1px solid var(--line);scroll-margin:1rem}
+section :last-child{margin-bottom:0}
+ol{padding-left:1.5rem}
+li{padding-left:.2rem;margin:.55rem 0}
+li::marker{font-weight:700;color:var(--brass)}
+details{border-bottom:1px solid var(--line);padding:.4rem 0}
+details:last-child{border-bottom:none}
+summary{padding:.55rem 0;font-weight:600;color:var(--green);cursor:pointer}
+details p{padding:0 0 .75rem}
+pre{background:var(--card);border:1px solid var(--line);border-radius:.6rem;line-height:1.65;padding:1rem 1.2rem;white-space:pre-wrap;user-select:all;font-family:ui-monospace,monospace;font-size:.9rem}
+.note,footer{color:var(--muted);font-size:.9rem}
+.contact{border:0;border-radius:.8rem;background:var(--mist);padding:1.5rem}
+.contact p{margin:.5rem 0}
+@media(max-width:360px){body>header,main,footer{width:calc(100% - 2rem)}.brand{font-size:1.2rem}header{gap:.55rem;font-size:.82rem}.brand svg{width:30px}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html"><svg width="36" height="36" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+<path d="M24 2 41 9 46 43Q46 46 43 46H5Q2 46 2 43L7 9Z" fill="#39833c"/>
+<g fill="#fffefa"><path d="M23 35C21 25 17 20 10 19q0 13 13 16ZM24 31Q23 14 37 12Q36 25 24 31Z"/><path d="M24 38q5-11 14-12-2 10-14 12Z" fill="#fffefa"/></g></svg>棋譜の庭</a>
+<a href="privacy.html">プライバシー</a>
+</header>
+<main>
+<p class="kicker">棋譜の庭　／　iPhone版</p>
+<h1>使い方とサポート</h1>
+<p class="intro">対局を終えたら、迷った一手を盤上で指し直してみましょう。解析もAIとの対局も、iPhoneの中で行います。</p>
+<nav aria-label="目次"><a href="#start">棋譜の取り込み</a><a href="#review">検討と対局</a><a href="#plan">料金と解約</a><a href="#contact">お問い合わせ</a></nav>
+<section id="start">
+<h2>棋譜を取り込む</h2>
+<p>対局元のアプリで棋譜の本文をコピーするか、棋譜ファイルをiPhoneの「ファイル」に保存します。棋譜の庭を開き、画面上部の「棋譜読込」をタップします。</p>
+<h3>コピーした棋譜を使う</h3>
+<p>「クリップボードから読み込む」欄の「ペースト」を選びます。自分が先手か後手かを自動判定できると、すぐに解析が始まります。「どちらがあなたですか？」と表示されたら、自分の名前か「自分の対局ではない」をタップしてください。<strong>選択が済んでから解析が始まります。</strong>無料プランでは新しい棋譜の解析に1局分を使います。</p>
+<h3>ファイルを使う</h3>
+<p>保存した棋譜ファイルを選びます。内容を確認し、必要に応じて編集してから「解析を開始」をタップします。</p>
+<p>解析中はアプリを手前に表示してください。途中で閉じたときは、画面上部の「対局履歴」からその棋譜を開くと、保存済みの続きから解析します。</p>
+<details>
+<summary>棋譜を読み込めないとき</summary>
+<p>対応形式はKIF、KIFU、KI2、CSAです。ファイルは1MB以下、文字コードはUTF-8またはShift_JIS、本文は30万文字以内、指し手は600手以内です。1局ずつ、初期局面と指し手を含む本文を取り込んでください。対局ページのURLや盤面の画像だけでは解析できません。外部アカウントの登録や対局の自動取得には対応していません。</p>
+</details>
+<details>
+<summary>短い練習用の棋譜をコピーする</summary>
+<p>次の枠内を長押しして全文をコピーできます。無料プランでこの棋譜を新しく解析すると、無料枠を1局使います。初回起動時に自動で表示される解析済みのサンプルは、無料枠を使いません。</p>
+<pre>棋戦：練習
+手合割：平手
+先手：青葉
+後手：若松
+1 ７六歩(77)
+2 ３四歩(33)
+3 ２二角成(88)
+4 同　銀(31)
+5 ４五角打
+6 中断</pre>
+</details>
+</section>
+<section id="review">
+<h2>気になる局面を調べる</h2>
+<h3>解析中に一手戻りたいとき</h3>
+<p>解析が進むと、盤も直近の解析済み局面に移動します。手動で局面を移動したり駒をタップしたりすると、盤の自動追従だけが止まり、解析は続きます。最新の解析済み局面に戻って自動追従を再開するには、「追従」をタップしてください。</p>
+<h3>自分の駒を手前にする</h3>
+<p>棋譜を読み込むと、対局元と対局者名から自分が先手か後手かを自動で判定します。事前の登録や文字入力は不要です。</p>
+<p>判定できないときだけ「どちらがあなたですか？」と表示されます。先手・後手の対局者名から自分の名前を1回タップすると、自分の駒が手前に並びます。他の人の対局なら「自分の対局ではない」を選びます。選択が済んでから盤が進むので、初手から駒の動きを追えます。</p>
+<p>選んだ名前は将棋アプリごとにiPhoneの中だけで覚えます。外部の対局サービスとは連携しません。自分の側が分かると、「対局履歴」でも自分が先手か後手かを確認できます。</p>
+<details>
+<summary>名前を選び直す、覚えた名前を削除する</summary>
+<p>盤上の対局者名をタップすると、自分の側を選び直せます。覚えた名前の一覧を確認するには、画面上部の「設定」から「覚えた名前」を開きます。不要な名前はこの一覧から削除できます。</p>
+<p>対局元が不明な棋譜では、先手・後手の片方だけが覚えた名前と一致したときに、その側を自分と判定します。両方に一致する場合や、どちらにも一致しない場合は、改めてどちらかを尋ねます。</p>
+</details>
+<h3>盤と駒の見た目を変える</h3>
+<p>上部のスライダーアイコンから「設定」を開きます。「自動」はiPhoneの外観に合わせます。ライト・ダークに固定することもできます。盤は標準・木目・青磁、駒は明朝・筆文字・ゴシックから選べます。</p>
+<h3>戦型のタグを確認する</h3>
+<p>本譜の序盤に駒がどう動いたかをもとに、角換わりや四間飛車などの代表的な戦型を自動で推定します。「形勢推移」のグラフの上と「対局履歴」に、当てはまる戦型のタグが並びます。手数が少ないなどの理由で判定できない場合、タグは表示されません。</p>
+<p>たとえば、一方が四間飛車を採用し、相手が持久戦を選んだ対局には「四間飛車」と「対振り持久戦」の2つのタグが付きます。「対局履歴」の検索欄にどちらの戦型名を入力しても、その対局が見つかります。</p>
+<h3>形勢の変化を読む</h3>
+<p>「形勢推移」の大きなグラフで、形勢が動いたところを探します。グラフをタップするか横になぞると、その手の局面に移動します。評価値と詰み表示は、いま盤に表示している局面のものです。プラスは先手有利、マイナスは後手有利です。</p>
+<h3>実戦の手と最善手を比べる</h3>
+<p>検討画面では、盤の下に実戦の手と同じ手番の最善手を1手だけ表示します。たとえば54手目の局面なら、53手目までの局面でAIが選んだ54手目と、実戦の54手目を比べられます。初期局面では第1手の最善手を表示します。</p>
+<p>最善手をタップすると、その手からの読み筋が開きます。最善手を試すと、実戦の手を指す直前の局面から分岐します。54手目の例では、53手目から別の手順を試せます。</p>
+<h3>別の手を試す</h3>
+<p>表示中の局面から自分で指し継ぐには、動かしたい駒か持ち駒をタップし、次に移動先のマスをタップします。成るかどうかを選べる場合は、希望の手を選んでください。「本譜に戻る」で指し継ぎを始めた局面に戻ります。試した手順は元の棋譜には書き込まれません。</p>
+<p>試した手が最善手と違う場合は、緑の「最善手」と青の「指した手」に、それぞれの読み筋が並びます。青の行を開くと、自分の手を残したまま相手の応手から先を試せます。最善手と一致するときは、チェックマークが付いた1行に読み筋がまとまります。</p>
+<h3>途中からAIと指す</h3>
+<p>対局を始めたい局面で「AI対局」をタップします。自分の側が分かると、その側があらかじめ選ばれます。先手・後手を確認し、必要に応じて変更してから「対局を始める」をタップします。AIの思考時間は1手あたり約1.4秒です。</p>
+<p>「対局を終えて検討」をタップすると、AIと指した手順をその場で見直せます。<strong>「本譜に戻る」とAI対局の手順は破棄されます。</strong>元の棋譜と解析結果は残ります。AI対局は履歴に保存されず、無料枠も使いません。</p>
+<details>
+<summary>「詰み」と表示されないとき</summary>
+<p>本譜の解析は1局面あたり約0.15秒を目安に探索します。詰みを読み切ると手数が表示され、すでに詰んだ局面には「詰み」と表示されます。短い探索で見つからない詰みもあれば、表示された手数より短い詰み方がある場合もあります。</p>
+</details>
+<details>
+<summary>対局履歴を開く、削除する</summary>
+<p>画面上部の「対局履歴」から、取り込んだ棋譜と解析結果を開けます。以前のバージョンで保存したAI対局も一覧には表示されません。削除するときは、一覧で対象の対局を左にスワイプし、「削除」をタップして確認します。元のファイルは残ります。履歴はほかの端末に自動同期されません。</p>
+</details>
+</section>
+<section id="plan">
+<h2>料金と購読の管理</h2>
+<p>画面上部の残り局数または「無制限」をタップすると「料金プラン」が開きます。新しい棋譜の解析は端末ごとに<strong>1日3局まで無料</strong>です。日本時間の午前0時に更新されます。履歴の閲覧や指し継ぎで無料枠は減りません。履歴を削除しても、その日に使った回数は戻りません。</p>
+<p>「棋譜の庭　無制限プラン」は日本で月額500円の自動更新サブスクリプションです。購読中は毎日何局でも自動解析できます。購入画面で価格を確認してからお申し込みください。購入を確定するとApple Accountに請求され、解約するまで1か月ごとに自動更新されます。</p>
+<details>
+<summary>購入を復元する</summary>
+<p>購入時と同じApple AccountでApp Storeにサインインし、通信できる状態で「料金プラン」の「購入を復元」を選びます。復元の対象は有効な購読です。削除した棋譜や解析履歴は復元されません。</p>
+</details>
+<details>
+<summary>解約する、請求について相談する</summary>
+<p>「料金プラン」から「購読を管理」を開きます。iPhoneの「設定」で自分の名前をタップし、「サブスクリプション」から対象の購読を選んでキャンセルすることもできます。<strong>アプリを削除しても購読は続きます。</strong></p>
+<p><a href="https://support.apple.com/ja-jp/118428?device-type=iphone">Appleの解約手順</a>　<a href="https://support.apple.com/ja-jp/118223">Appleの返金手続き</a></p>
+</details>
+<p class="note"><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">利用規約（Apple標準EULA）</a></p>
+</section>
+<section id="source">
+<h2>ソースコードとライセンス</h2>
+<p>棋譜の庭のiPhone通常版は、将棋エンジン「やねうら王」を組み込んでいます。通常版のソースコードは<a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU GPL バージョン3</a>のもとで無償で入手できます。無保証で提供します。</p>
+<p><a href="https://seeton.github.io/kifunoniwa/KifuNoNiwa-8-Source.zip" download>iPhone通常版 1.0.0（ビルド8）の対応ソースをダウンロード（ZIP、約13 MB）</a></p>
+<p>アプリ本体、エンジンの原典と変更手順、評価関数、ビルド方法、各ライブラリのライセンスを収録しています。アプリ内の「表示設定」から「使い方とライセンス」を開いても確認できます。</p>
+</section>
+<section id="contact" class="contact">
+<h2>お問い合わせ</h2>
+<p>運営者　seeton</p>
+<p>サポート窓口　<a href="mailto:yoseeton@icloud.com">yoseeton@icloud.com</a></p>
+<p>不具合のご相談は、iPhoneの機種、iOSとアプリのバージョン、直前の操作、表示されたエラーをお知らせください。ご意見や機能のご要望もこちらで受け付けます。</p>
+<p class="note">対局者の実名を含む棋譜、パスワード、確認コード、カード情報は送らないでください。</p>
+</section>
+</main>
+<footer><span>棋譜の庭　iOS 17以降</span><a href="privacy.html">プライバシーポリシー</a></footer>
+</body>
+</html>
