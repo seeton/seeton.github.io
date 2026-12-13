@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>使い方とサポート｜碁の庭</title>
+<style>
+:root{color-scheme:light dark;--paper:#f4f5f6;--ink:#202427;--green:#327a33;--muted:#626b73;--brass:#945c0f;--line:#d9dde0;--card:#fff;--mist:#e5f2e3}
+@media(prefers-color-scheme:dark){:root{--paper:#1b1c1f;--ink:#f3f5f6;--green:#93da86;--muted:#aeb6bf;--brass:#ffc56e;--line:#414449;--card:#282a2e;--mist:#293f32}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.9 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;overflow-wrap:anywhere}
+body>header,main,footer{width:min(100% - 2.5rem,45rem);margin:auto}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:.25em}
+a:hover{color:var(--brass)}
+:focus-visible{outline:3px solid #b07928;outline-offset:5px}
+header,footer,.brand{display:flex;align-items:center}
+header,footer{gap:1rem;justify-content:space-between;padding:1.25rem 0;flex-wrap:wrap;font-size:.9rem}
+header{border-bottom:1px solid var(--line)}
+footer{border-top:1px solid var(--line);padding-bottom:2.75rem}
+.brand,h1,h2{font-weight:600;color:var(--green)}
+.brand{font-size:1.38rem;letter-spacing:.08em;gap:.55rem;text-decoration:none}
+main{padding:clamp(2rem,6vw,3.75rem) 0 2rem}
+h1,h2,h3{line-height:1.45;text-wrap:balance}
+h1{font-size:clamp(1.48rem,6.5vw,2.55rem);letter-spacing:.025em;margin:.45rem 0 1rem}
+h2{display:flex;align-items:center;font-size:1.38rem;gap:.6rem;margin:0 0 .85rem}
+h2:before{content:"";display:block;flex:none;width:.65rem;height:.65rem;background:#ae7d3a;border-radius:50%}
+h3{font-size:1.05rem;margin:1.6rem 0 .35rem}
+p{margin:.45rem 0 .95rem}
+.kicker{font-size:.78rem;letter-spacing:.09em;font-weight:700;color:var(--brass);margin:0}
+.intro{font-size:1.05rem;margin:0;max-width:39rem}
+nav{display:flex;flex-wrap:wrap;gap:.4rem 1.3rem;margin:1.5rem 0 0;font-size:.94rem}
+nav a{display:inline-flex;align-items:center;min-height:2.75rem}
+section{margin-top:2.2rem;padding-top:2rem;border-top:1px solid var(--line);scroll-margin:1rem}
+section :last-child{margin-bottom:0}
+ol{padding-left:1.5rem}
+li{padding-left:.2rem;margin:.55rem 0}
+li::marker{font-weight:700;color:var(--brass)}
+details{border-bottom:1px solid var(--line);padding:.4rem 0}
+details:last-child{border-bottom:none}
+summary{padding:.55rem 0;font-weight:600;color:var(--green);cursor:pointer}
+details p{padding:0 0 .75rem}
+pre{background:var(--card);border:1px solid var(--line);border-radius:.6rem;line-height:1.65;padding:1rem 1.2rem;white-space:pre-wrap;user-select:all;font-family:ui-monospace,monospace;font-size:.9rem}
+.note,footer{color:var(--muted);font-size:.9rem}
+.contact{border:0;border-radius:.8rem;background:var(--mist);padding:1.5rem}
+.contact p{margin:.5rem 0}
+@media(max-width:360px){body>header,main,footer{width:calc(100% - 2rem)}.brand{font-size:1.2rem}header{gap:.55rem;font-size:.82rem}.brand svg{width:30px}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html"><svg width="36" height="36" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><defs><linearGradient id="bg" x2=".48" y2="1"><stop stop-color="#f2c977"/><stop offset="1" stop-color="#ad7130"/></linearGradient></defs><rect width="48" height="48" rx="10" fill="url(#bg)"/><path d="M4 15h40M4 33h40M15 4v40M33 4v40" fill="none" stroke="#804612" stroke-width=".9"/><circle cx="15" cy="15" r="8.35" fill="#192225"/><circle cx="33" cy="33" r="8.35" fill="#192225"/><circle cx="15" cy="33" r="8.35" fill="#fff9ef"/><circle cx="33" cy="15" r="1.5" fill="#52371f"/><path d="M10 12q2-4 7-3M28 30q2-4 7-3" stroke="#607378" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>碁の庭</a>
+<a href="privacy.html">プライバシーポリシー</a>
+</header>
+<main>
+<p class="kicker">碁の庭　／　iPhone版</p>
+<h1>使い方とサポート</h1>
+<p class="intro">SGFの本譜を一手ずつたどり、勢力図で黒と白の広がりを見比べられます。解析とCPU対局はiPhoneの中で行います。</p>
+<p class="note">iOS 17以降のiPhoneに対応しています。専用アカウントの登録は不要です。</p>
+<nav aria-label="このページの目次"><a href="#start">棋譜を開く</a><a href="#practice">打ち継ぎと対局</a><a href="#plan">料金プラン</a><a href="#faq">よくある質問</a><a href="#contact">お問い合わせ</a></nav>
+<section id="start">
+<h2>棋譜を開く</h2>
+<ol>
+<li>初回はサンプル棋譜「九路盤の攻防」が開きます。「勢力図」をオンにすると、黒と白の勢力が強い場所に小さな四角が現れます。</li>
+<li>自分の棋譜を開くには「読込」をタップし、「ファイルを選ぶ」でSGFを開くか、「ペースト」で貼り付けます。</li>
+<li>内容を確認し、「自動解析する」をタップします。グラフの上側は黒優勢、下側は白優勢です。グラフをなぞると、気になる手に移動できます。</li>
+<li>矢印で一手ずつ進めたり、再生ボタンで棋譜を自動再生したりできます。対局名をタップすると手順一覧が開きます。</li>
+</ol>
+<details><summary>貼り付けて試せるSGF</summary>
+<pre>(;GM[1]FF[4]SZ[9]KM[6.5]PB[黒]PW[白];B[gc];W[cc];B[fg];W[cg];B[dd];W[dc])</pre>
+<p>この例を新しく読み込むと無料枠を1局使います。アプリに最初から入っているサンプルは無料枠を使いません。</p></details>
+</section>
+<section id="practice">
+<h2>打ち継ぎと対局</h2>
+<h3>別の打ち方を比べる</h3>
+<p>空いた交点をタップすると、その手から打ち継げます。「本譜に戻る」で試した手順を消し、分岐前の局面へ戻ります。</p>
+<h3>CPUと対局する</h3>
+<p>「CPU対局」から現在の局面か空の碁盤を選び、自分の色を決めます。CPUは石取りやアタリを優先する練習相手です。「対局を終了」をタップしてからも手順を見直せます。</p>
+<h3>試した手順を残す</h3>
+<p>「別の棋譜に保存」を選ぶと、最初の配置から表示中の手までを新しい棋譜として残せます。保存前に本譜に戻ったり別の棋譜を開いたりすると、試した手順は消えます。</p>
+</section>
+<section id="plan">
+<h2>料金プラン</h2>
+<h3>1日3局まで無料</h3>
+<p>新しい棋譜の無料解析は1端末につき1日3局までです。1日の枠は端末の現地時間で毎日午前0時に更新します。日付が変わっても直近23時間で最大6局です。上限に達したときは、次に無料で解析できる日時を確認できます。</p>
+<p>アプリ内のサンプル、履歴の閲覧、同じ日の同一棋譜の再解析、打ち継ぎ、CPU対局は無料枠を使いません。履歴を削除しても使用済みの枠は戻りません。</p>
+<h3>無制限プラン　月額500円（日本）</h3>
+<p>画面上部の残り局数または「無制限」をタップすると、「料金プラン」が開きます。購読中は「碁の庭」で新しい棋譜を何局でも解析できます。他のアプリの購読とは別です。</p>
+<p>購入を確定するとApple Accountに請求される自動更新サブスクリプションです。解約するまで1か月ごとに更新されます。次の更新を止めるには、更新日の24時間前までに「購読を管理」から解約してください。アプリを削除しても解約されません。</p>
+<p>機種変更後などは、購入時と同じApple Accountで「購入を復元」を選びます。購入の復元で削除済みの棋譜や履歴は戻りません。購入、復元、購読の管理にはApp Storeへの接続が必要です。</p>
+<p><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">利用規約（Apple標準EULA）</a>　<a href="privacy.html">プライバシーポリシー</a></p>
+</section>
+<section id="faq">
+<h2>よくある質問</h2>
+<details><summary>SGFを読み込めないときは？</summary>
+<p>9路・13路・19路のSGFに対応しています。上限は1.2 MB、40万文字、700手です。ファイルはUTF-8かShift_JISで保存してください。複数の対局や変化がある場合、先頭の1局を開き、分岐ごとに最初の手順をたどります。初期配置、置き石、手番指定、パスに対応し、途中で石や手番を編集した棋譜には対応していません。</p></details>
+<details><summary>目差や勢力図はどう見ればいいですか？</summary>
+<p>目差は盤上の勢力の合計からコミを引いた概算です。コミの記載がなければ0目、空の碁盤から始めた対局は6.5目です。まだ片方の色しかない局面では、目差は表示されません。死活や正式な勝敗は判定しません。</p></details>
+<details><summary>打ち継ぎのルールは？</summary>
+<p>コウの直後の取り返しと自殺手を禁止し、両者が続けてパスすると終局します。スーパーコウには対応していません。手数の上限は本譜と合わせて700手です。</p></details>
+<details><summary>保存した棋譜を見るには？</summary>
+<p>画面上部の「履歴」で見たい棋譜を選びます。読み込んだSGFと手動で保存した棋譜が並びます。削除するには、一覧の棋譜を左へスワイプして「削除」を選びます。読み込み元のファイルは残ります。</p></details>
+</section>
+<section class="contact" id="contact">
+<h2>お問い合わせ</h2>
+<p>「碁の庭」のサポート窓口　seeton</p>
+<p><a href="mailto:yoseeton@icloud.com">yoseeton@icloud.com</a></p>
+<p>不具合のご相談には、iPhoneの機種、iOSのバージョン、直前の操作と表示された内容をお知らせください。パスワードや決済情報、対局者の個人情報は送らないでください。</p>
+</section>
+</main>
+<footer><span>© seeton</span><a href="privacy.html">プライバシーポリシー</a></footer>
+</body>
+</html>
