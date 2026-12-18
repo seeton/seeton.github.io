@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>使い方とサポート｜麻雀の庭</title>
+<style>
+:root{color-scheme:light dark;--paper:#f4f5f6;--ink:#202427;--green:#327a33;--muted:#626b73;--brass:#945c0f;--line:#d9dde0;--card:#fff;--mist:#e5f2e3}
+@media(prefers-color-scheme:dark){:root{--paper:#1b1c1f;--ink:#f3f5f6;--green:#93da86;--muted:#aeb6bf;--brass:#ffc56e;--line:#414449;--card:#282a2e;--mist:#293f32}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.9 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;overflow-wrap:anywhere}
+body>header,main,footer{width:min(100% - 2.5rem,45rem);margin:auto}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:.25em}
+a:hover{color:var(--brass)}
+:focus-visible{outline:3px solid #b07928;outline-offset:5px}
+header,footer,.brand{display:flex;align-items:center}
+header,footer{gap:1rem;justify-content:space-between;padding:1.25rem 0;flex-wrap:wrap;font-size:.9rem}
+header{border-bottom:1px solid var(--line)}
+footer{border-top:1px solid var(--line);padding-bottom:2.75rem}
+.brand,h1,h2{font-weight:600;color:var(--green)}
+.brand{font-size:1.38rem;letter-spacing:.08em;gap:.55rem;text-decoration:none}
+main{padding:clamp(2rem,6vw,3.75rem) 0 2rem}
+h1,h2,h3{line-height:1.45;text-wrap:balance}
+h1{font-size:clamp(1.48rem,6.5vw,2.55rem);letter-spacing:.025em;margin:.45rem 0 1rem}
+h2{display:flex;align-items:center;font-size:1.38rem;gap:.6rem;margin:0 0 .85rem}
+h2:before{content:"";display:block;flex:none;width:.6rem;height:.78rem;background:#ae7d3a;border-radius:.13rem}
+h3{font-size:1.05rem;margin:1.6rem 0 .35rem}
+p{margin:.45rem 0 .95rem}
+.kicker{font-size:.78rem;letter-spacing:.09em;font-weight:700;color:var(--brass);margin:0}
+.intro{font-size:1.05rem;margin:0;max-width:39rem}
+nav{display:flex;flex-wrap:wrap;gap:.4rem 1.3rem;margin:1.5rem 0 0;font-size:.94rem}
+nav a{display:inline-flex;align-items:center;min-height:2.75rem}
+section{margin-top:2.2rem;padding-top:2rem;border-top:1px solid var(--line);scroll-margin:1rem}
+section :last-child{margin-bottom:0}
+ol{padding-left:1.5rem}
+li{padding-left:.2rem;margin:.55rem 0}
+li::marker{font-weight:700;color:var(--brass)}
+details{border-bottom:1px solid var(--line);padding:.4rem 0}
+details:last-child{border-bottom:none}
+summary{padding:.55rem 0;font-weight:600;color:var(--green);cursor:pointer}
+details p{padding:0 0 .75rem}
+pre{background:var(--card);border:1px solid var(--line);border-radius:.6rem;line-height:1.65;padding:1rem 1.2rem;white-space:pre-wrap;user-select:all;font-family:ui-monospace,monospace;font-size:.9rem}
+.note,footer{color:var(--muted);font-size:.9rem}
+.contact{border:0;border-radius:.8rem;background:var(--mist);padding:1.5rem}
+.contact p{margin:.5rem 0}
+@media(max-width:360px){body>header,main,footer{width:calc(100% - 2rem)}.brand{font-size:1.2rem}header{gap:.55rem;font-size:.82rem}.brand svg{width:30px}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html"><svg width="36" height="36" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect width="48" height="48" rx="10" fill="#175341"/><rect x="11" y="7" width="26" height="36" rx="4" fill="#cdaf71"/><rect x="11" y="5" width="26" height="35" rx="4" fill="#fff8de"/><path d="M16 16h16v12H16z M24 10v25" fill="none" stroke="#a42d28" stroke-width="3"/></svg>麻雀の庭</a>
+<a href="privacy.html">プライバシー</a>
+</header>
+<main>
+<p class="kicker">麻雀の庭　／　iPhone版</p>
+<h1>使い方とサポート</h1>
+<p class="intro">まずはホームの「サンプル牌譜で試す」を押してみてください。東1局の7巡目、葵が立直をかける場面が開きます。あなたなら、ここで立直しますか？</p>
+<p class="note">牌譜の検討もAI対局も、iPhoneの中で行います。料金はかかりません。</p>
+<nav aria-label="目次"><a href="#import">牌譜の取り込み</a><a href="#review">検討と対局</a><a href="#faq">よくある質問</a><a href="#contact">お問い合わせ</a></nav>
+<section id="import">
+<h2>自分の牌譜を読み込む</h2>
+<ol>
+<li>ホームの「牌譜を読み込む」をタップします。天鳳のmjlogやMJAIのファイルを選ぶか、コピーした牌譜を貼り付けます。</li>
+<li>本文を確認し、Miaiの打ち方を選んで「解析する席を選ぶ」をタップします。</li>
+<li>東風戦か半荘戦かを確認し、検討する人の名前をタップします。<strong>席を選ぶと、その人の手牌を手前にして解析が始まります。</strong>席1〜4は牌譜中の番号0〜3に対応します。</li>
+</ol>
+<p>「追従中」を押すと、解析を続けながら前の局面を見られます。「追従」を押すと解析が済んだ最新の局面に戻ります。ホームに戻るか別のアプリに切り替えると解析は中断します。「検討を続ける」か「対局履歴」から再開できます。</p>
+</section>
+<section id="review">
+<h2>実戦の一手とMiaiを比べる</h2>
+<ol>
+<li>金色の枠が実戦で切った牌です。緑の推奨欄を押すと枠がMiaiの第一候補に移り、再び押すと実戦の牌に戻ります。</li>
+<li>グラフを指でなぞると、選んだ人の判断の場面を行き来できます。中央の再生ボタンで順番に進めることもできます。</li>
+<li>「この手」を押して「一手先」に切り替えると、次に自分が判断する場面の推奨手が表示されます。推奨欄を押すと、その場面に進みます。</li>
+</ol>
+<h3>実戦と推奨手が違った場面を探す</h3>
+<p>画面左上の牌譜名をタップすると「局面一覧」が開きます。「Miaiと異なる手に絞る」をオンにして、振り返りたい場面をタップします。</p>
+<h3>グラフの数字は何を表しますか？</h3>
+<p>その局面で、Miaiが実戦の一手に割り当てた確率です。和了率や放銃率は表していません。手出しとツモ切りが同じ牌なら合算し、赤五と通常の五、立直とダマは分けて数えます。</p>
+<h3>打ち方を変えるには？</h3>
+<p>検討画面上部のメニューから「トップ狙い」のMiai A、「バランス」のMiai B、「ラス回避」のMiai Cを選べます。切り替えると最初の局面から解析し直します。</p>
+</section>
+<section id="play">
+<h2>AIと一局打つ</h2>
+<p>ホームの「AI対局」で席と打ち方を選び、「対局を開始」を押します。東1局の一局戦で、各25,000点持ち、赤五各1枚、喰いタンありです。対局中に推奨手は表示されません。</p>
+<p>手牌を押すとすぐにその牌を切ります。立直は「立直」を押してから明るい牌を選びます。鳴き、槓、和了、見送りができるときは卓の下で選びます。</p>
+<h3>後で振り返るには？</h3>
+<p>「対局を終えて検討」または「対局を検討」を選び、打ち方を指定して「履歴に保存して検討」を押します。「中断してホームへ」で離れた対局は、アプリを終了したり別の牌譜を開いたりすると再開できなくなります。</p>
+<h3>同じ牌山で別の一手を試すには？</h3>
+<p>サンプル牌譜かアプリ内対局の検討画面で、試したい巡目に移動し、「AI対局」から「ここからAI対局」を押します。「本譜に戻る」で試した手順を破棄します。外部から読み込んだ牌譜では途中からの打ち直しはできません。</p>
+</section>
+<section id="faq">
+<h2>よくある質問</h2>
+<details><summary>牌譜を読み込めません</summary>
+<p>四人麻雀の天鳳mjlog（XMLまたはgzip圧縮）と、MJAI（1行1イベントまたはJSON配列）に対応しています。検討する人の配牌とツモ、四人の持ち点、局とドラの情報が必要です。三人麻雀、手牌だけの入力、天鳳のカスタムJSON、牌譜URLの自動取得には対応していません。</p>
+<p>文字コードはUTF-8かShift_JIS、サイズは解凍前後とも1.2 MB以内です。MJAIは6,000イベント以内、解析は800局面までです。</p></details>
+<details><summary>履歴を探したり削除したりするには？</summary>
+<p>「対局履歴」で対局者名や打ち方を検索できます。各行を左にスワイプし「削除」を選ぶと、端末内の履歴から削除します。元のファイルは残ります。サンプル牌譜は履歴に保存されません。</p></details>
+<details><summary>卓の色や明るさを変更できますか？</summary>
+<p>右上のスライダーから自動、ライト、ダークを選べます。卓の色は深緑、藍、紫紺の3種類です。</p></details>
+<details><summary>牌譜や解析結果は外部に送られますか？</summary>
+<p>牌譜の読み込みとMiaiの解析は端末内で完結します。保存内容と削除方法は<a href="privacy.html">プライバシーポリシー</a>をご覧ください。オフラインでも、ホーム右上のスライダーから「プライバシーポリシー」を開けます。</p></details>
+</section>
+<section>
+<h2>麻雀AIとライセンス</h2>
+<p><a href="https://riichi.miai.moe/">Miai Mahjong by nanomena</a> の四人麻雀用モデルとMikiri v2612を使用しています。モデルとソフトウェアの利用条件は、ホーム右上のスライダーから「使い方・ライセンス」を開いて確認できます。オンライン対局中に他のプレイヤーに対する助言を得る目的では使用しないでください。</p>
+</section>
+<section class="contact" id="contact">
+<h2>お問い合わせ</h2>
+<p>サポート窓口　<a href="mailto:yoseeton@icloud.com">yoseeton@icloud.com</a></p>
+<p>不具合のご相談には、iPhoneの機種、iOSのバージョン、直前の操作と表示された内容をお知らせください。牌譜の全文や対局者の個人情報は送らないでください。</p>
+</section>
+</main>
+<footer><span>麻雀の庭　iOS 17以降</span><a href="privacy.html">プライバシーポリシー</a></footer>
+</body>
+</html>
