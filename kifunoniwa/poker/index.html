@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>使い方とサポート｜ポーカーの庭</title>
+<meta name="description" content="iPhoneアプリ「ポーカーの庭」の使い方。テキサスホールデムのAI対戦、ハンドの読み込みと検討、打ち直し、履歴の管理、お問い合わせ窓口をご案内します。">
+<style>
+:root{color-scheme:light dark;--paper:#f7f7f0;--ink:#182a25;--pine:#205e48;--deep:#163d30;--note:#54655d;--brass:#87561a;--line:#d2ded4;--mist:#e2efe4;--card:#fffffd}
+@media(prefers-color-scheme:dark){:root{--paper:#131d1b;--ink:#f1f5ed;--pine:#a8d9ba;--deep:#e2eddf;--note:#b0bdb7;--brass:#f6cb85;--line:#40504a;--mist:#274238;--card:#23302c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.9 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;overflow-wrap:anywhere}
+body>header,main,footer{width:min(100% - 2.5rem,46rem);margin:auto}
+a{color:var(--pine);text-underline-offset:.24em;text-decoration-thickness:1px}
+a:hover{color:var(--brass)}
+:focus-visible{outline:3px solid var(--brass);outline-offset:.3rem}
+header,footer,.brand,nav{display:flex;align-items:center}
+header,footer{justify-content:space-between;padding:1rem 0;flex-wrap:wrap;gap:.3rem 1rem;font-size:.9rem}
+header{border-bottom:1px solid var(--line)}
+footer{border-top:1px solid var(--line);padding-bottom:2.7rem}
+.brand,h1{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;color:var(--deep);font-weight:600}
+.brand{font-size:1.32rem;text-decoration:none;gap:.6rem;letter-spacing:.06em}
+main{padding:clamp(1.9rem,6vw,3.4rem) 0 2.2rem}
+h1,h2,h3{line-height:1.5;text-wrap:balance}
+h1{font-size:clamp(1.4rem,6.4vw,2.45rem);margin:.55rem 0 1rem;letter-spacing:.02em}
+h2{font-size:1.34rem;font-weight:650;color:var(--pine);margin:0 0 .95rem}
+h3{font-size:1.05rem;margin:1.5rem 0 .3rem}
+p{margin:.35rem 0 1rem}
+.kicker{color:var(--brass);font-size:.82rem;font-weight:600;letter-spacing:.1em;margin:0}
+.intro{font-size:1.06rem;line-height:1.9}
+.note,footer{color:var(--note);font-size:.9rem}
+nav{flex-wrap:wrap;gap:0 1.25rem;font-size:.93rem;margin:1.2rem 0 0}
+header a,footer a,nav a{display:inline-flex;align-items:center;min-height:2.75rem}
+section{margin-top:1.8rem;padding-top:1.9rem;border-top:1px solid var(--line);scroll-margin:1rem}
+section :last-child{margin-bottom:0}
+ol{padding-left:1.5rem}
+li{padding-left:.2rem;margin:.65rem 0}
+li::marker{color:var(--brass);font-weight:700}
+details{border-bottom:1px solid var(--line);padding:.25rem 0}
+details:last-child{border-bottom:0}
+summary{cursor:pointer;color:var(--pine);padding:.65rem 0;font-weight:600}
+details p{padding:0 0 .55rem}
+pre{font:.91rem/1.85 ui-monospace,monospace;padding:1rem 1.15rem;border-radius:.7rem;background:var(--card);border:1px solid var(--line);white-space:pre-wrap;user-select:all}
+.contact{border:none;border-radius:1rem;background:var(--mist);padding:1.4rem 1.55rem}
+.contact p{margin:.5rem 0}
+.hand{display:flex;gap:1rem;align-items:center;padding:1.15rem 1.3rem;background:var(--mist);border-radius:1rem;margin:1rem 0 1.1rem}
+.hand p{margin:.35rem 0 0}
+.hand strong{color:var(--pine)}
+.hand svg{flex:none;width:22%;max-width:6.75rem;height:auto}
+@media(max-width:420px){.brand{font-size:1.14rem;gap:.45rem}.brand svg{width:30px}header{font-size:.82rem;gap:.25rem .5rem}.hand{padding:1rem;gap:.75rem}.hand svg{width:20%}.contact{padding:1.1rem}pre{font-size:.8rem;padding:.8rem}}
+@media(max-width:360px){body>header,main,footer{width:calc(100% - 2rem)}.hand svg{display:none}.brand{font-size:1rem}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html"><svg width="36" height="36" aria-hidden="true" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="11" fill="#175341"/><circle cx="34" cy="13" r="7" fill="#efca84"/><g transform="rotate(12 30 24)"><rect x="19" y="10" width="19" height="28" rx="3" fill="#f6ecd3"/><path d="M33 29c-12-7-3-14 0-9 3-5 11 2 0 9" fill="#ac373d"/></g><g transform="rotate(-13 18 24)"><rect x="8.5" y="10" width="20" height="29" rx="3" fill="#fffcf2" stroke="#175341" stroke-width="1"/><path d="M18.5 17c-2.3 3.4-7.2 6.3-5.7 9.8 1.1 2.5 4.2 1.9 5.3.3l-1.6 4h4l-1.6-4c1.1 1.6 4.2 2.2 5.3-.3 1.5-3.5-3.4-6.4-5.7-9.8" fill="#163d30"/></g></svg>ポーカーの庭</a>
+<a href="privacy.html">プライバシー</a>
+</header>
+<main>
+<p class="kicker">ポーカーの庭　／　iPhone版</p>
+<h1>使い方とサポート</h1>
+<p class="intro">まずはホームの「サンプルハンドで試す」をタップしてみてください。場に3枚のカードが出たフロップから検討を始められます。</p>
+<div class="hand">
+<svg viewBox="0 0 112 108" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><path id="spade" d="M0-13C-4-7-14-2-11 5Q-8 12-1 6L-4 13H4L1 6Q8 12 11 5C14-2 4-7 0-13" fill="#163d30"/></defs>
+<g transform="translate(45 3) rotate(10 26 42)"><rect width="56" height="84" rx="5" fill="#fffdf6" stroke="#b4bcb0"/><path d="M6 6v14M6 14l10-8m-7 6 8 8" stroke="#163d30" stroke-width="2.2" fill="none"/><use href="#spade" x="29" y="43"/></g>
+<g transform="translate(10 16) rotate(-10 28 42)"><rect width="56" height="84" rx="5" fill="#fffdf6" stroke="#a7b8ad"/><path d="M6 21l5-15h2l5 15m-10-5h8" stroke="#163d30" stroke-width="2.2" fill="none"/><use href="#spade" x="28" y="43"/></g>
+</svg>
+<div><strong>ここでコールしますか？</strong><p>手札は A♠ K♠、場札は 7♠ 8♠ Q♣。あなたの8枚のベットに、相手が26枚までレイズしました。あと1枚スペードが出ればフラッシュです。</p></div>
+</div>
+<p class="note">AI対戦も解析も、iPhoneの中で無料で行えます。チップは練習用です。購入や換金はできません。</p>
+<nav aria-label="目次"><a href="#review">検討と打ち直し</a><a href="#play">AI対戦</a><a href="#import">記録の取り込み</a><a href="#faq">よくある質問</a><a href="#contact">お問い合わせ</a></nav>
+<section id="review">
+<h2>実戦とAIの判断を比べる</h2>
+<ol>
+<li>グラフをなぞるか、前後のボタンを使って、振り返りたい場面に移動します。画面上部の解析方法を押して「アクション履歴」を開き、自分の手を選んでも、その判断の直前に移動できます。</li>
+<li>「この手」で実戦の手とAIの推奨を見比べます。「一手先」に切り替えると、次に自分が判断する場面の推奨を確認できます。</li>
+<li>別の打ち方を試したいときは、その場面で「AI対戦」を押します。「本譜に戻る」で元の検討に戻れます。最初の一手を変えたときは、戻った後に実戦との期待値の差を確認できます。読み込んだ記録にない伏せ札などはアプリが補います。</li>
+</ol>
+<h3>グラフの読み方</h3>
+<p>「取り分」は、推定した勝率に引き分けの確率の半分を加えた値です。「期待値」は、今から選ぶ手によって見込めるチップの増減です。1 BBはチップ2枚分で、ここで降りた場合を0 BBとします。</p>
+<p>期待値の計算では、ベットに相手が降りるかコールし、その先は追加のベットなしで最後まで開くと仮定します。実戦でそのとおりの結果になるとは限りません。</p>
+<h3>検討の続きはどこから開けますか？</h3>
+<p>解析中に手動で移動すると、自動追従だけが止まります。「追従」で解析済みの最新の局面に戻れます。ホームに戻るか、アプリを離れると解析が中断します。保存したハンドは「対戦履歴」から開けます。ホーム下部に「検討を続ける」が表示されていれば、そこから直接戻れます。</p>
+</section>
+<section id="play">
+<h2>AIと1対1で練習する</h2>
+<p>ホームで「AI対戦・バカラ」を選び、テキサスホールデムの設定で最初の席を選びます。「AI対戦を開始」を押すとカードが配られます。SBは1枚、BBは2枚を先に出し、最初はSBから、場札が出た後はBBから行動します。</p>
+<p>「汎用型」と「均衡型」は20・100・200 BBから持ち点を選べます。「学習型」は100 BB、「定跡型」は200 BBで、スライダーでも金額を決められます。どのAIも前のハンドからあなたの打ち方を学習しません。</p>
+<p>自分の手札2枚と場札5枚から最も強い5枚の組み合わせを作ります。相手が途中で降りても勝ちです。次のハンドは席を交替し、双方とも最初の持ち点に戻ります。</p>
+<h3>対戦を履歴に残すには？</h3>
+<p>決着後に「このハンドを検討」を押し、解析方法を選んで「履歴に保存して検討」を押します。保存しないまま次のハンドを始めると、前のハンドは置き換わります。</p>
+<h3>バカラも練習できますか？</h3>
+<p>ホームの「AI対戦・バカラ」から「バカラを開始」を選びます。プレイヤーとバンカーのどちらが9に近いか、または同点になるかを選ぶ練習です。カードはルールに従って配られ、「保存して検討」でそれまでの結果を振り返れます。</p>
+</section>
+<section id="import">
+<h2>終了したハンドを読み込む</h2>
+<ol>
+<li>ホームの「ハンドを読み込む」を開き、記録を貼り付けるか、ファイルを選びます。本文に直接入力することもできます。</li>
+<li>内容を確認し、「通常解析」か、より多くの試行を行う「精密解析」を選びます。貼り付けただけでは解析は始まりません。</li>
+<li>開始ボタンを押すと、読み込んだハンドを端末内の履歴に保存して解析します。</li>
+</ol>
+<h3>ホールデムの入力例</h3>
+<pre><code>HOLDEM SB 200
+As Ks | Qh Qd | 7s 8s Qc 2d Js
+r6 c / x r8 r26 c / r36 c / r78 c</code></pre>
+<p>1行目は自分の席と各自の持ち点、2行目は自分の手札、相手の手札、場札の順です。相手の伏せ札が不明なら <code>?</code>、場札がなければ <code>-</code> を使います。</p>
+<p>3行目は決着までの手順です。<code>x</code> はチェック、<code>c</code> はコール、<code>f</code> はフォールド、<code>r</code> に続く数字はそのラウンドで出す合計枚数です。ラウンドを <code>/</code> で区切ります。</p>
+</section>
+<section id="faq">
+<h2>よくある質問</h2>
+<details><summary>ファイルが読み込めません</summary>
+<p>文字コードはUTF-8、サイズは32 KB以内です。ホールデムは決着した1ハンドずつ読み込みます。最後に手札を見せ合った場合は相手の手札も必要です。「ファイル」アプリから直接開くときは拡張子を <code>.poker</code> にしてください。</p>
+<p>英語のPokerStars形式は、2人用のノーリミットでアンティがなく、ブラインドの比が1対2の記録に対応します。自分の手札と、スモールブラインドの整数倍で表せる実効持ち点・金額が必要です。</p></details>
+<details><summary>サンプルが見当たりません</summary>
+<p>ホーム左上の「遊び方と見本」から「ホールデムの見本」を選べます。対戦や検討の再開ボタンが表示されているときにも使えます。</p></details>
+<details><summary>保存した記録を検索、削除するには？</summary>
+<p>「対戦履歴」で手札や結果を検索できます。削除するときは対象の行を左にスワイプし、「削除」を選びます。読み込んだ元のファイルは残ります。</p></details>
+<details><summary>画面の明るさや卓の色を変えられますか？</summary>
+<p>ホーム右上のスライダーのアイコンから、外観を自動、ライト、ダークに切り替えられます。卓の色は深緑、藍、臙脂の3色です。</p></details>
+<details><summary>記録は外部に送られますか？</summary>
+<p>対戦、解析、履歴の保存は端末内で行います。自分で共有するときに渡す内容や履歴の消し方は<a href="privacy.html">プライバシーポリシー</a>で確認できます。</p></details>
+</section>
+<section class="contact" id="contact">
+<h2>お問い合わせ</h2>
+<p>サポート窓口　<a href="mailto:yoseeton@icloud.com">yoseeton@icloud.com</a></p>
+<p>不具合については、iPhoneの機種、iOSのバージョン、直前の操作と表示内容をお知らせください。対戦記録の全文や対戦者の個人情報は送らないでください。</p>
+</section>
+</main>
+<footer><span>ポーカーの庭　iOS 17以降</span><a href="privacy.html">プライバシーポリシー</a></footer>
+</body>
+</html>
